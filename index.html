@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050505">
+  <meta name="description" content="Vishnuprasad S — frontend developer, UI designer and tech creator.">
+  <title>Vishnuprasad S — J.A.R.V.I.S. Interface</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@400;500;600;700&family=Orbitron:wght@400;500;600;700;800&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div id="boot-screen" role="dialog" aria-label="J.A.R.V.I.S. startup sequence" aria-live="polite">
+    <canvas id="boot-canvas" aria-hidden="true"></canvas>
+    <div class="reactor-boot" aria-hidden="true">
+      <i></i><i></i><i></i><i></i>
+      <span></span>
+    </div>
+    <div class="boot-copy">
+      <p id="boot-line">POWER SYSTEMS STANDBY</p>
+      <div class="boot-progress"><span id="boot-progress"></span></div>
+      <p id="boot-percent">00%</p>
+    </div>
+    <button id="skip-intro" type="button">SKIP INTRO</button>
+  </div>
+
+  <canvas id="particle-field" aria-hidden="true"></canvas>
+  <div class="scanlines" aria-hidden="true"></div>
+  <div class="hex-grid" aria-hidden="true"></div>
+  <div class="reticle" aria-hidden="true"></div>
+  <div class="reticle-trail" aria-hidden="true"></div>
+
+  <header class="navbar">
+    <a class="brand" href="#home" aria-label="Vishnuprasad home">
+      <span class="brand-mark">VS</span>
+      <span>VISHNUPRASAD</span>
+    </a>
+    <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-navigation">
+      <span></span><span></span>
+    </button>
+    <nav aria-label="Primary navigation">
+      <ul class="nav-links" id="primary-navigation">
+        <li><a class="active" href="#home">01 / HOME</a></li>
+        <li><a href="#about">02 / ABOUT</a></li>
+        <li><a href="#skills">03 / SKILLS</a></li>
+        <li><a href="#projects">04 / PROJECTS</a></li>
+        <li><a href="#experience">05 / JOURNEY</a></li>
+        <li><a href="#contact">06 / CONTACT</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <aside class="hud-stack" aria-label="System status">
+    <button id="sound-toggle" type="button" aria-pressed="false" aria-label="Enable interface sound">AUDIO / OFF</button>
+    <div class="hud-data"><span>MARK VII</span><strong id="hud-clock">00:00:00</strong><span id="hud-date">MON // 00.00.00</span></div>
+  </aside>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-grid wrap">
+        <div class="hero-copy reveal">
+          <p class="eyebrow"><span></span> AVAILABLE FOR CREATIVE COLLABORATIONS</p>
+          <p class="system-label">J.A.R.V.I.S. // SUBJECT IDENTIFIED</p>
+          <h1>HELLO, I AM<br><span>VISHNUPRASAD S</span></h1>
+          <p class="hero-lead">I build intuitive digital experiences with thoughtful design, clean code, and a little futuristic energy.</p>
+          <div class="type-line"><span id="typed-role">FRONTEND DEVELOPER</span><i aria-hidden="true"></i></div>
+          <div class="hero-actions">
+            <a class="button" href="#projects"><span>EXPLORE PROJECTS</span><b>↗</b></a>
+            <a class="button secondary" href="./Vishnuprasad-CV.pdf" download><span>DOWNLOAD CV</span><b>↓</b></a>
+          </div>
+          <div class="hero-meta">
+            <span><i class="status-dot"></i> BASED IN INDIA</span>
+            <span>DESIGN-MINDED DEVELOPER</span>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal" aria-label="Holographic portrait of Vishnuprasad S">
+          <div class="holo-stage" id="holo-stage">
+            <canvas id="three-reactor" aria-hidden="true"></canvas>
+            <div class="hud-ring ring-a"></div>
+            <div class="hud-ring ring-b"></div>
+            <div class="hud-ring ring-c"></div>
+            <div class="hud-sweep"></div>
+            <div class="holo-photo">
+              <img src="./profile.jpg" alt="Portrait of Vishnuprasad S" loading="eager">
+              <span class="holo-flicker"></span>
+            </div>
+            <div class="corner target-tl"></div>
+            <div class="corner target-tr"></div>
+            <div class="corner target-bl"></div>
+            <div class="corner target-br"></div>
+            <div class="data-panel panel-a"><span>POWER</span><strong>100%</strong><i></i></div>
+            <div class="data-panel panel-b"><span>STATUS</span><strong>ONLINE</strong><i></i></div>
+            <div class="data-panel panel-c"><span>COORD</span><strong id="hud-coord">11.0168N</strong><i></i></div>
+            <div class="scan-caption">HOLOGRAM // VS-01</div>
+          </div>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#about"><span>SCROLL</span></a>
+    </section>
+
+    <section class="section" id="about">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <p class="section-kicker">01 // ABOUT</p>
+          <h2>SUBJECT <span>PROFILE</span></h2>
+          <p>Curious by nature. Creative by choice. Always building what's next.</p>
+        </div>
+        <div class="about-grid">
+          <article class="hud-card about-copy reveal corner-card">
+            <p class="card-code">ARCHIVE // 001</p>
+            <h3>Turning ideas into digital experiences.</h3>
+            <p>I'm Vishnuprasad S, a frontend developer, UI designer, and tech creator who enjoys bringing useful ideas to life on the web.</p>
+            <p>From responsive interfaces to AI-powered concepts, I care about making technology feel clear, engaging, and genuinely helpful.</p>
+          </article>
+          <div class="reactor-stats reveal">
+            <article class="hud-card reactor-stat corner-card"><div class="mini-reactor"><strong data-count="4">00</strong></div><span>Featured projects</span></article>
+            <article class="hud-card reactor-stat corner-card"><div class="mini-reactor"><strong data-count="3">00</strong></div><span>Hackathon milestones</span></article>
+            <article class="hud-card reactor-stat corner-card"><div class="mini-reactor"><strong data-count="6">00</strong></div><span>Creative strengths</span></article>
+            <article class="hud-card reactor-stat corner-card"><div class="mini-reactor"><strong data-count="1">00</strong></div><span>Curiosity level ∞</span></article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <p class="section-kicker">02 // CAPABILITIES</p>
+          <h2>POWER <span>SYSTEMS</span></h2>
+          <p>A mix of frontend craft, visual thinking, and practical problem-solving.</p>
+        </div>
+        <div class="skills-layout">
+          <article class="hud-card skills-panel reveal corner-card">
+            <div class="panel-title"><span>CORE MODULES</span><b>LOAD / 01</b></div>
+            <div class="skill"><div class="skill-top"><span>HTML &amp; CSS</span><b>90%</b></div><div class="skill-track"><i style="--level:90%"></i></div></div>
+            <div class="skill"><div class="skill-top"><span>JavaScript</span><b>82%</b></div><div class="skill-track"><i style="--level:82%"></i></div></div>
+            <div class="skill"><div class="skill-top"><span>UI / UX Design</span><b>78%</b></div><div class="skill-track"><i style="--level:78%"></i></div></div>
+            <div class="skill"><div class="skill-top"><span>React</span><b>72%</b></div><div class="skill-track"><i style="--level:72%"></i></div></div>
+            <div class="skill"><div class="skill-top"><span>Python</span><b>68%</b></div><div class="skill-track"><i style="--level:68%"></i></div></div>
+            <div class="skill"><div class="skill-top"><span>Debugging</span><b>80%</b></div><div class="skill-track"><i style="--level:80%"></i></div></div>
+          </article>
+          <article class="hud-card toolkit-panel reveal corner-card">
+            <div class="panel-title"><span>COMPATIBLE SYSTEMS</span><b>ONLINE</b></div>
+            <div class="gauge-grid">
+              <div class="gauge" style="--value:92"><strong>92</strong><span>HTML</span></div>
+              <div class="gauge" style="--value:88"><strong>88</strong><span>CSS</span></div>
+              <div class="gauge" style="--value:82"><strong>82</strong><span>JS</span></div>
+              <div class="gauge" style="--value:72"><strong>72</strong><span>React</span></div>
+            </div>
+            <div class="tool-cloud">
+              <span>PYTHON</span><span>RESPONSIVE UI</span><span>UI / UX</span><span>POSTER DESIGN</span>
+              <span>PROTOTYPING</span><span>AI CONCEPTS</span><span>PROBLEM SOLVING</span><span>GIT</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <p class="section-kicker">03 // SELECTED WORK</p>
+          <h2>ACTIVE <span>PROJECTS</span></h2>
+          <p>A few concepts focused on real-world problems and thoughtful technology.</p>
+        </div>
+        <div class="projects-grid">
+          <article class="hud-card project-card reveal tilt-card corner-card">
+            <div class="project-visual">
+              <div class="holo-art chart-art">
+                <svg viewBox="0 0 260 150" aria-hidden="true"><path d="M18 124h224M38 104l38-40 36 26 47-65 39 42 40-38"/><path d="M38 104l38-40 36 26 47-65 39 42 40-38v93H38z" opacity=".14"/></svg>
+                <span>FIN // AI</span>
+              </div>
+            </div>
+            <div class="project-content"><span class="project-code">PROJECT // 001</span><h3>AI Smart Financial Assistant</h3><p>An AI-powered concept for accessible budgeting insights and smarter financial decisions.</p><div class="tags"><span>AI</span><span>Finance</span><span>Web app</span></div><a href="#contact">DISCUSS PROJECT ↗</a></div>
+          </article>
+          <article class="hud-card project-card reveal tilt-card corner-card">
+            <div class="project-visual">
+              <div class="holo-art bulb-art">
+                <svg viewBox="0 0 260 150" aria-hidden="true"><path d="M130 20c-40 0-64 27-64 61 0 23 14 42 35 50v10h58v-10c21-8 35-27 35-50 0-34-24-61-64-61Z"/><path d="M110 141h40M118 151h24M52 81H28m204 0h-24M72 39 55 22m133 17 17-17"/></svg>
+                <span>AGRO // AI</span>
+              </div>
+            </div>
+            <div class="project-content"><span class="project-code">PROJECT // 002</span><h3>AI Agro Chatbot</h3><p>A friendly farming assistant concept for crop guidance, soil insights, and practical advice.</p><div class="tags"><span>AI assistant</span><span>Agriculture</span><span>Chatbot</span></div><a href="#contact">DISCUSS PROJECT ↗</a></div>
+          </article>
+          <article class="hud-card project-card reveal tilt-card corner-card">
+            <div class="project-visual">
+              <div class="holo-art leaf-art">
+                <svg viewBox="0 0 260 150" aria-hidden="true"><path d="M130 14c-52 0-88 29-88 69 0 27 20 48 48 48h80c28 0 48-21 48-48 0-40-36-69-88-69Z"/><path d="M66 94c31-3 47-31 64-31 18 0 30 16 64 8M86 119c22-20 31-28 44-28 15 0 26 11 44 8"/></svg>
+                <span>HEALTH // AI</span>
+              </div>
+            </div>
+            <div class="project-content"><span class="project-code">PROJECT // 003</span><h3>Farmer &amp; Leaf Health AI</h3><p>An AI diagnostics concept exploring farmer wellbeing and early signs of leaf disease.</p><div class="tags"><span>AI diagnostics</span><span>Health</span><span>Agri-tech</span></div><a href="#contact">DISCUSS PROJECT ↗</a></div>
+          </article>
+          <article class="hud-card project-card reveal tilt-card corner-card">
+            <div class="project-visual">
+              <div class="holo-art twin-art">
+                <svg viewBox="0 0 260 150" aria-hidden="true"><path d="m130 12 72 40v60l-72 38-72-38V52l72-40Z"/><path d="m58 52 72 41 72-41M130 93v57m-36-98 72 40v61"/></svg>
+                <span>TWIN // SOG</span>
+              </div>
+            </div>
+            <div class="project-content"><span class="project-code">PROJECT // 004</span><h3>Digital Twin for Social Good</h3><p>A digital twin concept designed to explore community-centered, positive impact.</p><div class="tags"><span>Digital twin</span><span>Community</span><span>Innovation</span></div><a href="#contact">DISCUSS PROJECT ↗</a></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="experience">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <p class="section-kicker">04 // THE JOURNEY</p>
+          <h2>MISSION <span>LOG</span></h2>
+          <p>Building, experimenting, and showing up for new challenges.</p>
+        </div>
+        <div class="timeline">
+          <article class="hud-card timeline-item reveal corner-card"><time>2025 // INNOVATION CHALLENGE</time><h3>Smart India Hackathon</h3><p>Participated in SIH 2025, taking on a collaborative challenge to build technology for real-world needs.</p></article>
+          <article class="hud-card timeline-item reveal corner-card"><time>2025 // ROBOTICS &amp; INNOVATION</time><h3>ROBOTHON 2K25</h3><p>Won the second round and was selected among the top 40 teams.</p></article>
+          <article class="hud-card timeline-item reveal corner-card"><time>COLLEGE-LEVEL COMPETITIONS</time><h3>Hackathons &amp; visual design</h3><p>Won second prize in college hackathons and a college-level logo design competition.</p></article>
+          <article class="hud-card timeline-item reveal corner-card"><time>ALWAYS IN PROGRESS</time><h3>Frontend development &amp; design</h3><p>Learning through hands-on projects across web development, UI design, and emerging technology.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <p class="section-kicker">05 // GET IN TOUCH</p>
+          <h2>SECURE <span>COMMUNICATION</span></h2>
+          <p>Have an idea, a project, or just want to connect? Send a note.</p>
+        </div>
+        <div class="contact-grid">
+          <aside class="hud-card contact-info reveal corner-card">
+            <div class="panel-title"><span>CONNECTION NODE</span><b>READY</b></div>
+            <h3>Start a conversation</h3>
+            <p>I'm open to creative collaborations, interesting ideas, and opportunities to build something useful.</p>
+            <a class="contact-email" href="mailto:onlyvishnuxcvv@gmail.com">onlyvishnuxcvv@gmail.com</a>
+            <p class="contact-phone">INDIA // <a href="tel:+918138898529">+91 81388 98529</a></p>
+            <nav class="social-panel" aria-label="Social profiles">
+              <a href="https://github.com/" target="_blank" rel="noreferrer"><span>01</span> GITHUB <b>↗</b></a>
+              <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer"><span>02</span> LINKEDIN <b>↗</b></a>
+              <a href="https://www.instagram.com/" target="_blank" rel="noreferrer"><span>03</span> INSTAGRAM <b>↗</b></a>
+              <a href="https://wa.me/918138898529" target="_blank" rel="noreferrer"><span>04</span> WHATSAPP <b>↗</b></a>
+            </nav>
+          </aside>
+          <form class="hud-card contact-form reveal corner-card" id="contact-form">
+            <div class="terminal-head"><span>SECURE TERMINAL // TX-05</span><b>● ENCRYPTED</b></div>
+            <div class="form-row">
+              <label><span>YOUR NAME</span><input id="name" name="name" type="text" placeholder="ENTER IDENTIFIER" autocomplete="name" required></label>
+              <label><span>EMAIL ADDRESS</span><input id="email" name="email" type="email" placeholder="ENTER ADDRESS" autocomplete="email" required></label>
+            </div>
+            <label><span>MESSAGE</span><textarea id="message" name="message" placeholder="ENTER TRANSMISSION..." required></textarea></label>
+            <button class="button transmit" type="submit"><span>TRANSMIT MESSAGE</span><b>◎</b></button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>© <span id="year"></span> <strong>VISHNUPRASAD S</strong></span>
+      <p>STARK INDUSTRIES // POWERED BY J.A.R.V.I.S.</p>
+      <a href="#home">BACK TO TOP ↑</a>
+    </div>
+  </footer>
+
+  <noscript><style>#boot-screen{display:none}.reveal{opacity:1}</style></noscript>
+  <script src="./script.js" defer></script>
+</body>
+</html>
